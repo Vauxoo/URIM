@@ -5,4 +5,4 @@
 [submodule "urim"]
 	path = urim
 	url = git@git.vauxoo.com:vauxoo/urim.git
-	branch = 19.0-mig-urim-isaako34
+	branch = 19.0
